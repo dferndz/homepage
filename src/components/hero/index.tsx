@@ -34,7 +34,7 @@ function HeroBanner() {
           />
         </Heading>
         <div className={styles.indexCtas}>
-          <Link className="button button--primary" to="/docs">
+          <Link className="button button--primary" to="/docs/intro">
             <Translate>View Resume</Translate>
           </Link>
           <Link className="button button--info" to="https://github.com/dferndz">
